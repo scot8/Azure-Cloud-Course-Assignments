@@ -1,17 +1,17 @@
-# Azure Cloud Labs (CST8912)
+# Azure Cloud Course Assignments
 
-Graded lab assignments for the CST8912 cloud computing course, working with services on Microsoft Azure.
+Graded assignments for an Azure cloud computing course, working with services on Microsoft Azure.
 
 ## Contents
 
-| Folder | Lab | Notes |
+| Folder | Assignment | Notes |
 |---|---|---|
-| `lab3` | Graded Lab Activity 3 (week 4) | Lab report (Word document) |
-| `lab4` | Graded Lab Activity 4 (week 5) | Lab report, plus a README on copying data from an Azure SQL Database to Azure Blob Storage with Azure Data Factory |
-| `lab6` | Graded Lab Activity 6 (week 7) | Lab report (Word document) |
-| `lab9` | Graded Lab Activity 9 (week 12) | Lab report (Word document) |
-| `lab10z` | Graded Lab Activity 10 (weeks 13-14) | Lab report (Word document) |
+| `lab3` | Assignment 3 (week 4) | Report (Word document) |
+| `lab4` | Assignment 4 (week 5) | Report, plus a README on copying data from an Azure SQL Database to Azure Blob Storage with Azure Data Factory |
+| `lab6` | Assignment 6 (week 7) | Report (Word document) |
+| `lab9` | Assignment 9 (week 12) | Report (Word document) |
+| `lab10z` | Assignment 10 (weeks 13-14) | Report (Word document) |
 
-## Highlight: Lab 4
+## Highlight: Assignment 4
 
 Copy data from an Azure SQL Database to an Azure Blob Storage container using Azure Data Factory. See [lab4/README.md](lab4/README.md) for the steps.
